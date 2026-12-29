@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<img width="100%" src="./assets/theme/profile-card.svg" alt="Ariba Shaikh, she/her. Frontend developer in progress, cybersecurity at the core. B.Tech Cyber Forensics and Internet Security, Ajeenkya DY Patil University. Mumbai, India. Learning, building, securing. Open to work."/>
+<img width="100%" src="./assets/theme/profile-card.svg" alt="Ariba Shaikh, she/her. Frontend developer now building backend, cybersecurity at the core. B.Tech Cyber Forensics and Internet Security, Ajeenkya DY Patil University. Mumbai, India. Learning, building, securing. Open to work."/>
 
 <a href="https://diary-portfolio-olive.vercel.app/"><img width="210" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
 <a href="https://github.com/aribashaikh02?tab=repositories"><img width="210" src="./assets/theme/btn-projects.svg" alt="Projects"/></a>
@@ -38,7 +38,7 @@
 
 ## 01 — THE OPERATOR
 
-<img width="100%" src="./assets/theme/operator.svg" alt="Frontend developer in progress. Cybersecurity at the core. I build thoughtful web experiences and study the systems that keep them trustworthy. My focus is growing from frontend development into full-stack engineering, while developing a practical foundation in cyber forensics and application security."/>
+<img width="100%" src="./assets/theme/operator.svg" alt="Frontend developer, now building backend. Cybersecurity at the core. I build thoughtful web experiences and study the systems that keep them trustworthy. With my frontend foundation in place, I am now focusing on backend development with Python, alongside a practical foundation in cyber forensics and application security."/>
 
 <img width="100%" src="./assets/theme/classes.svg" alt="Build: responsive interfaces, UX, web apps. Protect: cyber forensics, secure coding, security fundamentals. Collaborate: Git, GitHub, projects, hackathons."/>
 
@@ -52,7 +52,7 @@
 
 <img width="100%" src="./assets/theme/quick-scan.svg" alt="Education: B.Tech Cyber Forensics and Internet Security, Ajeenkya DY Patil University. Experience: Frontend Developer Intern at TalentPlay, Sankalp and FortVerse; Open Source Contributor at Code-Not-Found."/>
 
-<img width="100%" src="./assets/theme/focus.svg" alt="Current focus: frontend development, secure application design, backend fundamentals. Open to internships, freelance projects, open-source collaboration, hackathons."/>
+<img width="100%" src="./assets/theme/focus.svg" alt="Current focus: backend development with Python, and cybersecurity. Open to internships, freelance projects, open-source collaboration, hackathons."/>
 
 <img width="100%" src="./assets/theme/north-star.svg" alt="My north star: build interfaces people enjoy using, understand the systems underneath, and keep security in the room from day one."/>
 
@@ -64,9 +64,9 @@
 
 ## 03 — TOOLKIT
 
-<img width="100%" src="./assets/theme/tools.svg" alt="Core tools: HTML, CSS, Python, Git, GitHub. Currently expanding: JavaScript, React, Node.js, Java."/>
+<img width="100%" src="./assets/theme/tools.svg" alt="Core tools: HTML, CSS, JavaScript, React, Python, Flask, MySQL, R, Git, GitHub. Currently expanding: Django, FastAPI."/>
 
-<img width="100%" src="./assets/theme/skill-tree.svg" alt="Frontend: HTML and CSS, JavaScript, Next.js, responsive UI, interface design. Security: cybersecurity fundamentals, secure coding mindset, digital forensics studies, web application security, authorized lab practice. Build and learn: Python, Git and GitHub, Flask basics, backend and APIs, full-stack development, AI/ML exploration."/>
+<img width="100%" src="./assets/theme/skill-tree.svg" alt="Frontend: HTML and CSS, JavaScript, Next.js, responsive UI, interface design. Security: cybersecurity fundamentals, secure coding mindset, digital forensics studies, web application security, authorized lab practice. Backend and data: Python and data structures, Flask, MySQL basics, R basics, Git and GitHub, backend and APIs (learning), AI/ML exploration."/>
 
 </div>
 
@@ -160,11 +160,6 @@
 
 ## 06 — GITHUB SIGNAL
 
-<img width="49%" src="https://raw.githubusercontent.com/aribashaikh02/aribashaikh02/output/stats.svg" alt="GitHub stats"/>
-<img width="49%" src="https://raw.githubusercontent.com/aribashaikh02/aribashaikh02/output/languages.svg" alt="Most used languages"/>
-
-<img width="78%" src="https://github-readme-streak-stats.herokuapp.com/?user=aribashaikh02&hide_border=true&background=150a0d&ring=e0324a&fire=f27a88&currStreakLabel=f27a88&sideLabels=f27a88&currStreakNum=f4e6e4&sideNums=f4e6e4&dates=bd9a9d&stroke=4a1320" alt="GitHub contribution streak"/>
-
 <img width="100%" src="https://raw.githubusercontent.com/aribashaikh02/aribashaikh02/output/github-contribution-grid-snake.svg" alt="Red snake eating the contribution graph"/>
 
 </div>
@@ -175,7 +170,7 @@
 
 ## 07 — CURRENT QUESTS
 
-<img width="100%" src="./assets/theme/quests.svg" alt="In the workshop: responsive web applications, practical cybersecurity projects, backend and API fundamentals, secure coding, Git and GitHub workflows. On the radar: full-stack development, web application security, digital forensics and incident response, network security and vulnerability assessment, ethical hacking in authorized lab environments, Python security automation, AI/ML foundations."/>
+<img width="100%" src="./assets/theme/quests.svg" alt="In the workshop: backend development with Python, Python web frameworks, practical cybersecurity projects, secure coding, Git and GitHub workflows. On the radar: full-stack development, web application security, digital forensics and incident response, network security and vulnerability assessment, ethical hacking in authorized lab environments, Python security automation, AI/ML foundations."/>
 
 </div>
 
