@@ -182,7 +182,7 @@
 
 <img width="100%" src="./assets/theme/contact.svg" alt="Have a project, security idea, or open-source issue? Let's connect."/>
 
-<a href="https://diary-portfolio-olive.vercel.app/"><img width="1800" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://diary-portfolio-olive.vercel.app/"><img width="180" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
 <a href="https://github.com/aribashaikh02"><img width="180" src="./assets/theme/btn-github.svg" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/ariba-ayaz-shaikh-349ba6380"><img width="180" src="./assets/theme/btn-linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:aribashaikhtech@gmail.com"><img width="180" src="./assets/theme/btn-email.svg" alt="Email"/></a>
