@@ -5,13 +5,14 @@
 <br/><br/>
 
 <img width="100%" src="./assets/theme/profile-card.svg" alt="Ariba Shaikh, she/her. Frontend developer now building backend, cybersecurity at the core. B.Tech Cyber Forensics and Internet Security, Ajeenkya DY Patil University. Mumbai, India. Learning, building, securing. Open to work."/>
+<br/>
 
 <a href="https://diary-portfolio-olive.vercel.app/"><img width="210" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
 <a href="https://github.com/aribashaikh02?tab=repositories"><img width="210" src="./assets/theme/btn-projects.svg" alt="Projects"/></a>
 <a href="https://www.linkedin.com/in/ariba-ayaz-shaikh-349ba6380"><img width="210" src="./assets/theme/btn-linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:aribashaikhtech@gmail.com"><img width="210" src="./assets/theme/btn-email.svg" alt="Email"/></a>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=aribashaikh02&style=flat-square&color=7f1028&label=VISITORS" alt="Profile views"/>
 &nbsp;
@@ -37,6 +38,7 @@
 ## 01 — THE OPERATOR
 
 <img width="100%" src="./assets/theme/operator.svg" alt="Frontend developer, now building backend. Cybersecurity at the core. I build thoughtful web experiences and study the systems that keep them trustworthy. With my frontend foundation in place, I am now focusing on backend development with Python, alongside a practical foundation in cyber forensics and application security."/>
+<br/>
 
 <img width="100%" src="./assets/theme/classes.svg" alt="Build: responsive interfaces, UX, web apps. Protect: cyber forensics, secure coding, security fundamentals. Collaborate: Git, GitHub, projects, hackathons."/>
 
@@ -180,10 +182,10 @@
 
 <img width="100%" src="./assets/theme/contact.svg" alt="Have a project, security idea, or open-source issue? Let's connect."/>
 
-<a href="https://diary-portfolio-olive.vercel.app/"><img width="210" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
-<a href="https://github.com/aribashaikh02"><img width="210" src="./assets/theme/btn-github.svg" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/ariba-ayaz-shaikh-349ba6380"><img width="210" src="./assets/theme/btn-linkedin.svg" alt="LinkedIn"/></a>
-<a href="mailto:aribashaikhtech@gmail.com"><img width="210" src="./assets/theme/btn-email.svg" alt="Email"/></a>
+<a href="https://diary-portfolio-olive.vercel.app/"><img width="1800" src="./assets/theme/btn-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://github.com/aribashaikh02"><img width="180" src="./assets/theme/btn-github.svg" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ariba-ayaz-shaikh-349ba6380"><img width="180" src="./assets/theme/btn-linkedin.svg" alt="LinkedIn"/></a>
+<a href="mailto:aribashaikhtech@gmail.com"><img width="180" src="./assets/theme/btn-email.svg" alt="Email"/></a>
 
 <img width="100%" src="./assets/theme/footer.svg" alt="End of file. Keep building. Keep questioning."/>
 
